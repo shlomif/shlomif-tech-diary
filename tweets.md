@@ -1883,3 +1883,11 @@ https://futurama.fandom.com/wiki/Good_news,_everyone%21 is good news for the vie
 
 ----
 
+“I would like to get into her pants; but if I will - how will I get out of them?”
+
+#humor #humour #joke #puns
+
+( https://twitter.com/shlomif/status/2124883122336510145 )
+
+----
+
