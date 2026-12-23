@@ -1891,3 +1891,9 @@ https://futurama.fandom.com/wiki/Good_news,_everyone%21 is good news for the vie
 
 ----
 
+Construction workers build links: doors, windows, roads, corridors, bridges, conduits, stairways, elevators.
+
+(  )
+
+----
+
